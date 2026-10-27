@@ -1,0 +1,13 @@
+{
+ "deposition": "23680138",
+ "doi": "10.5281/zenodo.23680138",
+ "conceptdoi": "10.5281/zenodo.23531193",
+ "version": "1.0.8",
+ "checks": {
+  "version_is_1_0_8": true,
+  "file_present": true,
+  "title_kept": true,
+  "creators_kept": true,
+  "licence_kept": true
+ }
+}

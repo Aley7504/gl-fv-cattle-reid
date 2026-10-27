@@ -129,13 +129,19 @@ publication).
 ## Changes in v1.0.7
 
 * **CFF arm for the EfficientNetV2-S backbone** (`results/P4C_EFFNETV2_*`): the third global representation evaluated under the CFF protocol, trained on the same nested split with the same ArcFace objective and the same inner-validation selection rule; the local branch, the region of interest and the per-fold codebooks are the frozen ones. The BatchNorm statistic-group deviation is recorded in the training record.
-* **CFF coverage-ladder intervals** (`results/cff_ladder_ci/`): the identity-cluster bootstrap that the ladder plan declared and that was never executed has now been run; the three-image rung reproduces the sealed primary contrast exactly, which validates the recomputation.
+* **CFF coverage-ladder intervals** (`results/cff_ladder_ci/`): the identity-cluster bootstrap that the ladder plan declared and that was never executed has now been run; the three-image rung reproduces the sealed point estimate (+3.74 pp) exactly and returns [+2.36, +5.26] against the sealed [+2.34, +5.25]; the second-decimal difference comes from two implementations of the identity-cluster bootstrap, not from a different estimand.
 * **H2025 per-query ranks** (`results/h2025_per_query/`): the per-query ranks of the global and fused arms for every regime, realization and seed, so the primary numbers can be recomputed from a file instead of by re-running the evaluation program; the accompanying validation file recomputes the reported contrast and interval from that file.
 * The scripts that produced these files are in `code/`.
 
-## Changes in v1.0.7
+## Changes in v1.0.8
 
-* **CFF arm for the EfficientNetV2-S backbone** (`results/P4C_EFFNETV2_*`): the third global representation evaluated under the CFF protocol, trained on the same nested split with the same ArcFace objective and the same inner-validation selection rule; the local branch, the region of interest and the per-fold codebooks are the frozen ones. The BatchNorm statistic-group deviation is recorded in the training record.
-* **CFF coverage-ladder intervals** (`results/cff_ladder_ci/`): the identity-cluster bootstrap that the ladder plan declared and that was never executed has now been run; the three-image rung reproduces the sealed primary contrast exactly, which validates the recomputation.
-* **H2025 per-query ranks** (`results/h2025_per_query/`): the per-query ranks of the global and fused arms for every regime, realization and seed, so the primary numbers can be recomputed from a file instead of by re-running the evaluation program; the accompanying validation file recomputes the reported contrast and interval from that file.
-* The scripts that produced these files are in `code/`.
+* **Scripts for Tables S8, S9 and S10** (`code/stage_d_pca_gmm.py`, `code/stage_f_sift.py`,
+  `code/run_fusion_baselines.py`). The PCA/GMM sensitivity, the SIFT baseline and the fusion-rule comparison
+  were previously shipped as outputs only. All three read frozen artefacts and retrain nothing; the fusion-rule
+  script first reproduces the sealed Global, Local and fused ranks to 1e-9 and aborts otherwise.
+* **Fusion-rule outputs** (`results/fusion_rule/`): the per-query ranks of the Global, Local, fused and max
+  rules on the CFF endpoint, and the summary that Table S10 reports.
+* **Stage S6 interval wording**: the three-image rung of the coverage ladder reproduces the sealed point
+  estimate; its interval differs from the sealed one in the second decimal because the two analyses use
+  different aggregation order and random-number generators.
+* **README**: a duplicated "Changes in v1.0.7" section was removed.

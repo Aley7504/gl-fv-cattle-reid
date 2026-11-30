@@ -14,7 +14,32 @@ has its own version DOI; the GitHub tag of the same name points at the commit th
 | 1.0.6 | 2026-10-22 | 10.5281/zenodo.23585335 | v1.0.6 | measured pipeline cost, PCA/GMM sensitivity, EfficientNetV2-S arm, SIFT baseline, comparator scripts |
 | 1.0.7 | 2026-10-23 | — (GitHub only) | v1.0.7 | CFF EfficientNetV2-S arm, CFF coverage-ladder intervals, H2025 per-query ranks |
 | 1.0.8 | 2026-10-27 | 10.5281/zenodo.23680138 | v1.0.8 | scripts and outputs for Supplementary Tables S8–S10; fusion-rule outputs |
+| **1.1.1** | **2026-11-30** | **10.5281/zenodo.24673515** | **v1.1.1** | **figure sources: architecture plate replaced by the draw.io vector export and the 600 dpi raster used in the manuscript** |
 | **1.1.0** | **2026-11-30** | **10.5281/zenodo.24669151** | **v1.1.0** | **revision assets: statistical registry, evidence tables, annotation records, edge/ARM parity, figure sources, Farm-480 correction** |
+
+## 1.1.1 — figure-source correction (published 2026-11-30)
+
+One defect in the v1.1.0 archive is corrected. Nothing else changes: no data file, no script, no result
+file and no metadata other than the version, the DOI references and this note. No experiment was re-run and
+no number in the manuscript is affected.
+
+### Fixed — `figures/Figure1_architecture.*`
+
+* `figures/Figure1_architecture.pdf` was a 46,747-byte raster-backed rendering produced by a plotting
+  backend, not the drawing the plate was made in. It is replaced by the 2,227,555-byte vector export of the
+  draw.io source (`diagrams.net` creator, `pdf-lib` producer, single 1423 x 708 pt page, 186 vector paths,
+  selectable text). The plate can now be enlarged without loss.
+* `figures/Figure1_architecture.png` was a 407,523-byte raster that did not match the image embedded in the
+  manuscript. It is replaced by the 600 dpi export that is byte-identical to the manuscript image
+  (5452 x 2474 px, 2,757,618 bytes, SHA-256 `8f95d573…`).
+* `figures/Figure1_architecture.drawio` is new: the editable drawing both exports come from (with its three
+  photographs embedded, no external references), so the plate can be re-exported at any scale.
+* `docs/FIGURE1_PROVENANCE.md` records how both exports were produced and how to regenerate them from the
+  draw.io source.
+
+The v1.1.0 record stays public and unmodified. `ARCHIVE_MANIFEST_v110.csv` and `checksums.sha256` are
+regenerated for this release; the manifest keeps its original filename so that references to it in the
+v1.1.0 notes and in the manuscript's internal records remain resolvable.
 
 ## 1.1.0 — revision release (published 2026-11-30)
 

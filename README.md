@@ -13,8 +13,9 @@ the public datasets (see **Data** below).
 
 | What | Version | DOI |
 |---|---|---|
-| Code and frozen artefacts | v1.0.8 (latest published) | [10.5281/zenodo.23680138](https://doi.org/10.5281/zenodo.23680138) |
-| Code and frozen artefacts | **v1.1.0** (this revision) | [10.5281/zenodo.24669151](https://doi.org/10.5281/zenodo.24669151) |
+| Code and frozen artefacts | **v1.1.1** (current) | [10.5281/zenodo.24673515](https://doi.org/10.5281/zenodo.24673515) |
+| Code and frozen artefacts | v1.1.0 (previous) | [10.5281/zenodo.24669151](https://doi.org/10.5281/zenodo.24669151) |
+| Code and frozen artefacts | v1.0.8 (superseded) | [10.5281/zenodo.23680138](https://doi.org/10.5281/zenodo.23680138) |
 | Concept DOI for all code versions | — | [10.5281/zenodo.23531193](https://doi.org/10.5281/zenodo.23531193) |
 | Farm frames, 528-frame record | v1.0.0 | [10.5281/zenodo.23529142](https://doi.org/10.5281/zenodo.23529142) |
 | Farm frames, 480-frame correction | **v1.1.0** | [10.5281/zenodo.24669177](https://doi.org/10.5281/zenodo.24669177) |
@@ -35,7 +36,7 @@ Version history, per-version DOIs and what changed in each release: `CHANGELOG.m
 | `models/` | Three frozen MobileNetV2-ArcFace global checkpoints (seeds 42/43/44, 128-D, 112x112) with their configs, and the EfficientNetV2-S arm (training records, per-epoch history, holdout embeddings; the 82 MB weights are regenerable with `code/stage_e_train_global_effnetv2.py`). |
 | `registry/` | `E12_STATISTICAL_REGISTRY_FINAL.csv` — all 116 tests in 16 planned families, with raw and Holm-adjusted p-values, cluster counts and a source pointer per row. |
 | `evidence/` | The contrast-level tables behind the paper's claims, grouped by question: `encoding/`, `fusion/`, `correction_damage/`, `cross_session/`, `degradation/`, `annotations/`, `edge/`. |
-| `figures/` | Figure sources: the evaluation-design plate (PNG/SVG/drawio), the architecture plate (PDF/PNG), the restored qualitative rank-behaviour plate, per-figure data (Figures 3, 4, 7) and the case-verification table. |
+| `figures/` | Figure sources: the evaluation-design plate (PNG/SVG/drawio), the architecture plate (draw.io vector PDF plus the 600 dpi raster used in the manuscript — see `docs/FIGURE1_PROVENANCE.md`), the restored qualitative rank-behaviour plate, per-figure data (Figures 3, 4, 7) and the case-verification table. |
 | `results/` | Machine-readable outputs behind the tables: absolute metrics, ablations, bootstrap CIs, the H2025 cross-split duplicate audit with its visual review sheet, the farm evaluation of the **deployed** configuration, the same evaluation under the detector configuration kept for diagnosis, the detector failure-mode diagnosis, farm strata reconciliation, ROI-rule comparison, measured pipeline cost, PCA/GMM sensitivity, EfficientNetV2-S backbone arm, SIFT + Fisher Vector baseline, comparator results and `results_summary.csv`. |
 | `manifests/` | `h2025_clean_manifest.csv` (per-image manifest of the filtered H2025 subset: identity, capture date from the source filename, gallery/query role, SHA-256, source clip) and `farm_manifest_528.csv` (the original 528-frame manifest, kept for continuity). |
 | `third_party/` | Vendored HesAffNet/HardNet++ PyTorch code (see provenance note inside). Not written by the authors. |
@@ -67,7 +68,7 @@ varies and which family in the statistical registry it feeds.
 | **H2025** | Filtered subset of the public Holstein2025 release; 56/8/16 identity partition (train / inner validation / holdout). | Images from the original release; this repository redistributes the split manifests, the per-image manifest, the codebook and derived features — **not** the images. |
 | **CFF** | Cows Frontal Face Dataset, five-fold identity-disjoint protocol over 256 identities, 768 gallery and 1,104 query images. | Zenodo, DOI [10.5281/zenodo.10535934](https://doi.org/10.5281/zenodo.10535934). Not mirrored here. |
 | **ReCowGnition** | Cross-session protocol with two evaluation regimes (I_ALL, I_CS). | Per-query and contrast tables in `results/` and `evidence/cross_session/`. |
-| **Farm** | One acquisition session in Jilin Province, China; one manually verified identity per clip. Original release: 44 clips / 528 frames. Analysed set: **40 unique clips / 480 frames** (240 gallery, 240 query) after removing four byte-identical duplicate clips. | Zenodo, DOI [10.5281/zenodo.23529142](https://doi.org/10.5281/zenodo.23529142) (528-frame record, v1.0.0) and the 480-frame correction (v1.1.0, reserved). Licence CC BY-NC 4.0 — see `DATA_LICENSE.md`. |
+| **Farm** | One acquisition session in Jilin Province, China; one manually verified identity per clip. Original release: 44 clips / 528 frames. Analysed set: **40 unique clips / 480 frames** (240 gallery, 240 query) after removing four byte-identical duplicate clips. | Zenodo, DOI [10.5281/zenodo.23529142](https://doi.org/10.5281/zenodo.23529142) (528-frame record, v1.0.0) and the 480-frame correction (v1.1.0). Licence CC BY-NC 4.0 — see `DATA_LICENSE.md`. |
 
 `docs/PROTOCOLS.md` states, for each source, the acquisition conditions, the split logic, the evaluation
 protocol, the metrics and the citation.

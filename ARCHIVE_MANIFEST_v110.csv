@@ -199,8 +199,9 @@ category,item,path,status,bytes,sha256
 13 CPU/GPU/ARM efficiency,,code/edge/pillow_equiv.py,present,3454,816b54cdbf19cb720c1f5203348ffc78c8576bc9e64956c6959c144ca4744351
 13 CPU/GPU/ARM efficiency,,code/edge/pillow_resize_fixedpoint.py,present,3199,390a6986def85ff8f09a02a3b1c53259e52a7ee3f6c6624bd01148e9e1e26e70
 13 CPU/GPU/ARM efficiency,,code/edge/sweep_pillow_fixedpoint.py,present,3377,e938e6c75cfccb25bd327faa73b419ab3ecd132a301d1081a443678a005d232c
-14 figure data and plotting scripts,,figures/Figure1_architecture.pdf,present,46747,717f1eae2a4b9fdd00eeec90094acb5d8415d356ee6884af419fe36dd9256c7f
-14 figure data and plotting scripts,,figures/Figure1_architecture.png,present,407523,646d723875aa0bd76383b3f1ed5888ea34f168b42d8760e9214ffc3f696add09
+14 figure data and plotting scripts,,figures/Figure1_architecture.drawio,present,2691892,be8a20f137af4b76e18dc6d936bf121a72601ec823b2832caa6141b8babd5ebc
+14 figure data and plotting scripts,,figures/Figure1_architecture.pdf,present,2227555,069c34acd7cecc4d08393fe9846caa5228580f1c94f4ac50b3fbe4e0a87afc40
+14 figure data and plotting scripts,,figures/Figure1_architecture.png,present,2757618,8f95d573728e972e75bb28b9d4822866366ab1922bc9d1fc96684e37725debf1
 14 figure data and plotting scripts,,figures/Figure2_evaluation_design.drawio,present,45031,69334d5ac25a76b98433fd0e81d99cfa3421c3f15b2260e79f031d4af42322e8
 14 figure data and plotting scripts,,figures/Figure2_evaluation_design.png,present,714272,4927505a42d80c66a3d40bcf280813c52927c7811d7bfac92db1dcd9b2efa7de
 14 figure data and plotting scripts,,figures/Figure2_evaluation_design.svg,present,20439,5cd58bb1fa0ecc3f79553830deba9fbc1dc61ed733330d99f96ce4fd4f424eea

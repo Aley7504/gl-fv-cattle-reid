@@ -1,4 +1,4 @@
-* text=auto
+* text=auto eol=lf
 
 # binaries must never be line-ending converted
 *.png binary

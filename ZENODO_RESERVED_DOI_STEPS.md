@@ -1,8 +1,16 @@
 # Zenodo: creating the two new-version drafts and reserving their DOIs
 
-Nothing here has been executed. The workspace has **no `ZENODO_TOKEN`**, so no draft exists yet and no DOI has
-been reserved. This file records the exact steps, the real record identifiers and where the reserved DOI must be
-written once it exists.
+**Executed on 2026-11-30.** Both versions are public:
+
+| Record | Version | DOI | Deposited files |
+|---|---|---|---|
+| Code and artefacts | 1.1.0 | **10.5281/zenodo.24669151** | `gl-fv-cattle-reid-v1.1.0.zip` (30.56 MB) |
+| Farm frames, corrected | 1.1.0 | **10.5281/zenodo.24669177** | `farm_frames_480.zip`, `farm_manifest_480.csv`, `farm_duplicate_evidence.csv`, `SHA256SUMS_farm480.txt`, `FARM_CORRECTION_NOTE.md` |
+
+Downloaded files were re-hashed after publication: 30,563,267 B → `2fd70cbb…0beac` and 100,578,537 B →
+`d23aaf65…0cf1e7`, both identical to the local artefacts. The archival zip was built before the DOI back-fill, so
+its internal README still shows the "reserved" wording; the repository at tag v1.1.0 carries the final DOIs. This
+file is kept as the procedure record for the next version.
 
 **Verified against the Zenodo API on 2026-11-30** (public metadata, no token):
 

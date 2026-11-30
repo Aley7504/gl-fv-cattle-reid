@@ -14,10 +14,10 @@ the public datasets (see **Data** below).
 | What | Version | DOI |
 |---|---|---|
 | Code and frozen artefacts | v1.0.8 (latest published) | [10.5281/zenodo.23680138](https://doi.org/10.5281/zenodo.23680138) |
-| Code and frozen artefacts | **v1.1.0** (this revision) | **reserved — see `CHANGELOG.md`; not yet public** |
+| Code and frozen artefacts | **v1.1.0** (this revision) | [10.5281/zenodo.24669151](https://doi.org/10.5281/zenodo.24669151) |
 | Concept DOI for all code versions | — | [10.5281/zenodo.23531193](https://doi.org/10.5281/zenodo.23531193) |
 | Farm frames, 528-frame record | v1.0.0 | [10.5281/zenodo.23529142](https://doi.org/10.5281/zenodo.23529142) |
-| Farm frames, 480-frame correction | **v1.1.0** | **reserved — not yet public** |
+| Farm frames, 480-frame correction | **v1.1.0** | [10.5281/zenodo.24669177](https://doi.org/10.5281/zenodo.24669177) |
 
 Version history, per-version DOIs and what changed in each release: `CHANGELOG.md`.
 

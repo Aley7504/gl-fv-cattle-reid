@@ -16,10 +16,15 @@ keywords:
   - ArcFace
   - precision livestock farming
 license: MIT
-# The v1.1.0 DOI is reserved in Zenodo but has not been published; do not cite it until
-# ZENODO_RESERVED_DOI_STEPS.md records the assigned value. Cite the concept DOI for the
-# collection or the latest published version DOI listed below.
+# v1.1.0 was published on 2026-11-30 (code and farm correction). The concept DOIs cover all
+# versions; cite the version DOI of the release you actually used.
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24669151
+    description: "Code and frozen artefacts (v1.1.0)"
+  - type: doi
+    value: 10.5281/zenodo.24669177
+    description: "Farm frames, 40 identities / 480 frames (v1.1.0, corrected)"
   - type: doi
     value: 10.5281/zenodo.23531193
     description: "Concept DOI — all versions of the code and frozen artefacts"
@@ -28,7 +33,7 @@ identifiers:
     description: "Code and frozen artefacts, latest published version (v1.0.8)"
   - type: doi
     value: 10.5281/zenodo.23529142
-    description: "Labelled farm frames, 528-frame record (v1.0.0); the 480-frame correction has its own reserved DOI"
+    description: "Labelled farm frames, 528-frame record (v1.0.0, superseded by the 480-frame correction)"
   - type: url
     value: "https://github.com/Aley7504/gl-fv-cattle-reid"
     description: "Development repository"

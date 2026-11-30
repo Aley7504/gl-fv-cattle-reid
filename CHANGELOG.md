@@ -14,9 +14,9 @@ has its own version DOI; the GitHub tag of the same name points at the commit th
 | 1.0.6 | 2026-10-22 | 10.5281/zenodo.23585335 | v1.0.6 | measured pipeline cost, PCA/GMM sensitivity, EfficientNetV2-S arm, SIFT baseline, comparator scripts |
 | 1.0.7 | 2026-10-23 | — (GitHub only) | v1.0.7 | CFF EfficientNetV2-S arm, CFF coverage-ladder intervals, H2025 per-query ranks |
 | 1.0.8 | 2026-10-27 | 10.5281/zenodo.23680138 | v1.0.8 | scripts and outputs for Supplementary Tables S8–S10; fusion-rule outputs |
-| **1.1.0** | **this release** | **reserved, see below** | **v1.1.0** | **revision assets: statistical registry, evidence tables, annotation records, edge/ARM parity, figure sources, Farm-480 correction** |
+| **1.1.0** | **2026-11-30** | **10.5281/zenodo.24669151** | **v1.1.0** | **revision assets: statistical registry, evidence tables, annotation records, edge/ARM parity, figure sources, Farm-480 correction** |
 
-## 1.1.0 — revision release (prepared, not yet published)
+## 1.1.0 — revision release (published 2026-11-30)
 
 Prepared for the major revision of the manuscript. No new experiments, no retraining and no feature
 re-extraction were performed for this release: every file listed here was produced during the study and
@@ -83,7 +83,7 @@ absolute local paths are **not** part of any public release.
 
 ### DOI status
 
-The v1.1.0 DOI is **reserved but not yet published**, and the same holds for the Farm-480 correction. Both
-are recorded in `ZENODO_RESERVED_DOI_STEPS.md`; this file and `CITATION.cff` are updated with the real
-reserved DOIs before any public announcement. Until then, the archived version to cite is **v1.0.8,
-10.5281/zenodo.23680138**.
+Published 2026-11-30. This release: **10.5281/zenodo.24669151** (concept 10.5281/zenodo.23531193). The
+Farm-480 correction is a separate record: **10.5281/zenodo.24669177** (concept 10.5281/zenodo.23529141).
+The previous version (v1.0.8, 10.5281/zenodo.23680138) and the 528-frame farm record
+(10.5281/zenodo.23529142) remain public and unchanged.

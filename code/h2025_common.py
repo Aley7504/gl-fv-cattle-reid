@@ -3,9 +3,9 @@
 """H2025 Clean Restart —— 公共库。
 
 边界纪律（fail-closed）
-    * 本项目一切**写入**必须落在 D:\\H2025_clean_restart 之内。
-    * 旧工程（D:\\牛脸识别, D:\\cattle_reid_isolated_20260915, D:\\Cow_project）与 C 盘只读。
-    * 读取只允许：原始数据、公开预训练权重、旧说明/审计报告。
+    * 本项目一切**写入**必须落在 H2025_ROOT 之内（默认：本仓库根目录，可用环境变量覆盖）。
+    * 原始数据目录、公开预训练权重与旧审计报告为只读；不得写入。
+    * 需要额外禁止写入的根目录，写入环境变量 H2025_FORBID（以 os.pathsep 分隔）。
 
 精度纪律
     * 正式实验必须 FP32：tf32_matmul / tf32_cudnn 全部显式关闭。
@@ -22,10 +22,10 @@ from pathlib import Path
 # --------------------------------------------------------------------------- #
 # 路径
 # --------------------------------------------------------------------------- #
-ROOT = Path(r"D:\H2025_clean_restart")
-DATA_ROOT = Path(r"D:\牛脸识别\data\Holstein2025_original")
-REF_ROOT = Path(r"D:\复现论文")
-LEGACY_ARCHIVE = Path(r"D:\H2025_legacy_archive")
+ROOT = Path(os.environ.get("H2025_ROOT") or Path(__file__).resolve().parents[1])
+DATA_ROOT = Path(os.environ.get("H2025_DATA_ROOT") or (ROOT / "data" / "Holstein2025_original"))
+REF_ROOT = Path(os.environ.get("H2025_REF_ROOT") or ROOT)
+LEGACY_ARCHIVE = Path(os.environ.get("H2025_LEGACY_ARCHIVE") or (ROOT / "legacy_archive"))
 
 _SUBDIRS = [
     "configs", "data_audit", "manifests", "splits", "models", "models/global",
@@ -39,14 +39,10 @@ def _norm(p):
 
 
 _PROJECT = _norm(ROOT)
-_FORBID = [
-    _norm("C:/"),
-    _norm("D:/牛脸识别"),
-    _norm("D:/cattle_reid_isolated_20260915"),
-    _norm("D:/Cow_project"),
-    _norm("D:/H2025_legacy_archive"),
-    _norm("D:/H2025_confirmatory_reid"),
-]
+# Fail-closed write guard: nothing outside the project root may be written. Additional roots can be
+# excluded by listing them in H2025_FORBID (os.pathsep-separated), e.g. a read-only data mount.
+_FORBID = [_norm("C:/")]
+_FORBID += [_norm(p) for p in os.environ.get("H2025_FORBID", "").split(os.pathsep) if p.strip()]
 
 
 def _under(child, parent):

@@ -16,6 +16,22 @@ Two arms are reported and kept clearly separate:
   (1) SIFT-FV alone (local branch only, no global branch);
   (2) GL-FVF with the local branch replaced by SIFT-FV (the fusion comparison).
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import json
 import sys
 import time
@@ -24,8 +40,9 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
-WORK = Path(r"D:\CowReID_Paper\strengthening_20261023")
+ROOT = Path(_X('H2025_clean_restart'))
+DATA_ROOT = Path(_os.environ.get('H2025_DATA_ROOT') or (ROOT / 'data' / 'Holstein2025_original'))
+WORK = Path(_P(r'strengthening_20261023'))
 OUT = WORK / "results_raw" / "stage_f_sift"
 OUT.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -77,8 +94,7 @@ def build_descriptors(subset, split_name, rels):
     descs, n_kp, n_sel = [], [], []
     t0 = time.time()
     for rel in rels:
-        d, k, s = sift_descriptors(ROOT / "data" / "Holstein2025_original" / rel
-                                   if False else (Path(r"D:\牛脸识别\data\Holstein2025_original") / rel))
+        d, k, s = sift_descriptors(DATA_ROOT / rel)
         descs.append(d)
         n_kp.append(k)
         n_sel.append(s)

@@ -1,0 +1,21 @@
+{
+ "ours_params": 3927497,
+ "ours_global_params": 2422004,
+ "ours_train_only_head": 19584,
+ "ours_local_frozen_params": 1500229,
+ "ours_fv_codebook_params": 5264,
+ "dino_params": 27820128,
+ "hu_params": 45399389,
+ "ours_sec_per_epoch": 2.988666666666667,
+ "hu_sec_per_epoch": 212.3341333333333,
+ "ours_epochs": 20,
+ "hu_epochs": 100,
+ "ours_batch": 64,
+ "hu_batch": 4,
+ "sources": {
+  "ours_ckpt": "D:\\H2025_clean_restart\\analysis\\stage_p3b\\runs\\fold0_s42\\best.pt",
+  "hu_ckpt": "C:\\CowReID_Archive\\P5_FINAL_ARCHIVE_20260930_EXTRACTED\\03_P5B_FORMAL_RUNS\\fold0_s42\\best.pt",
+  "dino": "analysis/stage_p4a/P4A_INPUT_SEAL.json"
+ },
+ "gap_vram": "only Hu2025 has a recorded peak (2.212 GB); ours and DINOv3 have none"
+}

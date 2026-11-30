@@ -1,0 +1,31 @@
+﻿key,value
+device,100ASK_IMX6ULL_PRO
+task,Global-only final timing on frozen-equivalent ROI path
+model,global_seed42_opset10_raw.onnx + NumPy L2
+preprocess,"Pillow-equivalent BILINEAR prec=22 + ImageNet mean/std, on board"
+n_images,20
+rounds,3
+warmup_passes,3
+batch,1
+threads,cv2.setNumThreads(1); OpenCL off; OMP/OPENBLAS/MKL=1
+timing_clock,board time.monotonic()
+interval,preprocess+forward+L2+cosine+identity-max; decode separate
+cpu,"{""cur_khz"": ""792000"", ""min_khz"": ""198000"", ""max_khz"": ""792000"", ""governor"": ""ondemand"", ""thermal"": [[""/sys/class/thermal/thermal_zone0/temp"", ""51668""]]}"
+rss_peak_kb,70000
+mem_available_kb_start,364948
+mem_available_kb_end,365032
+decode_ms,"{""mean_ms"": 3.6298, ""median_ms"": 3.5528, ""p95_ms"": 4.4645, ""min_ms"": 2.6297, ""max_ms"": 4.6363}"
+preprocess_ms,"{""mean_ms"": 429.3442, ""median_ms"": 429.9755, ""p95_ms"": 435.6362, ""min_ms"": 409.7543, ""max_ms"": 438.132}"
+preprocess_ms_images_per_s,2.3291
+forward_ms,"{""mean_ms"": 652.6879, ""median_ms"": 652.6908, ""p95_ms"": 656.2127, ""min_ms"": 649.8227, ""max_ms"": 657.195}"
+forward_ms_images_per_s,1.5321
+l2_ms,"{""mean_ms"": 0.6762, ""median_ms"": 0.667, ""p95_ms"": 0.8141, ""min_ms"": 0.6563, ""max_ms"": 0.8167}"
+l2_ms_images_per_s,1478.8524
+cosine_ms,"{""mean_ms"": 0.3124, ""median_ms"": 0.3095, ""p95_ms"": 0.319, ""min_ms"": 0.304, ""max_ms"": 0.4427}"
+cosine_ms_images_per_s,3201.0243
+identity_max_ms,"{""mean_ms"": 3.4758, ""median_ms"": 3.3957, ""p95_ms"": 3.7877, ""min_ms"": 3.325, ""max_ms"": 4.1047}"
+identity_max_ms_images_per_s,287.7036
+retrieval_ms,"{""mean_ms"": 4.4643, ""median_ms"": 4.3735, ""p95_ms"": 4.7647, ""min_ms"": 4.2983, ""max_ms"": 5.0827}"
+retrieval_ms_images_per_s,223.9993
+end_to_end_ms,"{""mean_ms"": 1086.4964, ""median_ms"": 1087.2542, ""p95_ms"": 1092.3833, ""min_ms"": 1066.9437, ""max_ms"": 1095.189}"
+end_to_end_ms_images_per_s,0.9204

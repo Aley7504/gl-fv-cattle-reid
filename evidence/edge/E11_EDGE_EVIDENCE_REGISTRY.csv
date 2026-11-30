@@ -1,0 +1,15 @@
+﻿evidence_id,claim,value,scope,source_file,status
+EDGE-01,Global-only end-to-end latency on real edge device,mean 1086.4964 ms / median 1087.2542 ms / p95 1092.3833 ms,"100ASK_IMX6ULL_PRO, FP32, batch=1, single thread, 20 queries x 3 rounds",results/E11_EDGE_FINAL_GLOBAL_SUMMARY.csv,VERIFIED
+EDGE-02,Global-only throughput on real edge device,0.9204 images/s,same as EDGE-01,results/E11_EDGE_FINAL_GLOBAL_SUMMARY.csv,VERIFIED
+EDGE-03,Stage decomposition,preprocess 429.3442 ms; forward 652.6879 ms; L2+cosine+identity-max 4.4643 ms; decode 3.6298 ms (separate),same as EDGE-01; single wall-clock interval excludes decode,results/E11_EDGE_FINAL_GLOBAL_SUMMARY.csv,VERIFIED
+EDGE-04,Peak resident memory,"70,000 kB",same as EDGE-01,results/E11_EDGE_FINAL_GLOBAL_SUMMARY.csv,VERIFIED
+EDGE-05,Numerical parity of deployed Global branch,input max diff 0; embedding max abs diff 2.3477e-6; cosine min 1.0,"20 fixed queries, frozen Pillow-equivalent preprocessing",results/E11_EDGE_FINAL_NUMERICAL_PARITY.csv,PASS 20/20
+EDGE-06,Top-1 identity and true-rank agreement,top1 20/20; true_rank 20/20,"20 queries, 2 identities only (NOT dataset accuracy)",results/E11_EDGE_FINAL_NUMERICAL_PARITY.csv,VERIFIED
+EDGE-07,FV1024 encoding on board (cached descriptors),mean 11.7051 ms; median 11.40965 ms; max abs diff 0 vs host,frozen PCA32/GMM16 codebook; same encoding path as E10,results/E11_EDGE_LOCAL_COMPONENT_PROBE.csv,VERIFIED
+EDGE-08,Cached-feature fusion + retrieval cost,mean 12.75779 ms; top-1 20/20 identical; score max diff <= 5e-9,"alpha=0.5, identity-max, 72 templates / 16 identities; cached features only",results/E11_EDGE_CACHED_FUSION_RETRIEVAL.csv,VERIFIED
+EDGE-09,Zero-descriptor fallback semantics,not triggered in this batch (0/20),"semantics implemented, unverified in practice",results/E11_EDGE_CACHED_FUSION_RETRIEVAL.csv,N/A (not triggered)
+EDGE-10,Local CNN (AffNet/OriNet/HardNet++) on-device inference,ONNX import rejected by OpenCV 3.4.9 DNN (unsupported operators),no workaround attempted beyond scope,results/E11_EDGE_LOCAL_COMPONENT_PROBE.csv,BLOCKED
+EDGE-11,Full GL-FVF on-device deployment,not achieved,Hessian-affine front-end not ported,E11_EDGE_FINAL_REPORT.md,BLOCKED
+EDGE-12,Superseded OpenCV-preprocessing timing,669.6404 ms / 1.4933 img/s,NON-equivalent preprocessing; historical auxiliary only,results/E11_EDGE_GLOBAL_SUMMARY.csv,SUPERSEDED (excluded from main efficiency table)
+EDGE-13,Model export provenance,checkpoint sha256 2746d62e...51f060; external-L2 ONNX sha256 b5a8e344...61bea8,"strict=True load, inference path only, ArcFace prototype excluded",E11_EDGE_MODEL_EXPORT_MANIFEST.json,VERIFIED
+EDGE-14,Preprocessing equivalence root cause and fix,"Pillow 22-bit fixed-point resize; bit-exact reproduction, 0 diff on 20/20",Python fixed-point implementation; not a hardware lower bound,scripts/pillow_equiv.py,VERIFIED

@@ -1,0 +1,5 @@
+﻿contrast,contrast_id,arm_a,arm_b,a_pct,b_pct,effect_pp,ci_lo_pp,ci_hi_pp,raw_p,test,n_clusters,config
+Local-FV - Local-MP,D1,M2,M1,53.5354,30.303,23.2323,8.2353,36.6667,0.02734375,exact sign-flip enumeration (2^16),16,"E09/E10 same-source pipeline; supplements E03, does not replace it"
+Global+FV - Global+MP (primary),D2,M4,M3,52.862,42.4242,10.4377,4.6414,15.2908,0.01220703125,exact sign-flip enumeration (2^16),16,"E09/E10 same-source pipeline; supplements E03, does not replace it"
+Global+FV - Global,D3,M4,M0,52.862,39.3939,13.468,5.6978,22.808,0.00390625,exact sign-flip enumeration (2^16),16,"E09/E10 same-source pipeline; supplements E03, does not replace it"
+Global+MP - Global,D4,M3,M0,42.4242,39.3939,3.0303,-3.5355,12.0887,0.503173828125,exact sign-flip enumeration (2^16),16,"E09/E10 same-source pipeline; supplements E03, does not replace it"

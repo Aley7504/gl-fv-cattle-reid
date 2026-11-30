@@ -1,0 +1,7 @@
+﻿factor,code,label,n_queries,n_queries_effective_I_ALL,n_queries_effective_I_CS,n_identities,n_sessions,note
+pose_view,1,near_frontal,434,434,321,151,5,manual labels only
+pose_view,2,oblique,118,118,95,69,5,manual labels only
+pose_view,3,unknown,2,2,1,2,2,unknown reported but excluded from group comparison
+occlusion_degree,4,no_visible_occlusion,14,14,11,13,4,manual labels only
+occlusion_degree,5,visible_occlusion,540,540,406,161,5,manual labels only
+occlusion_degree,6,unknown,0,0,0,0,0,unknown reported but excluded from group comparison

@@ -1,0 +1,24 @@
+{
+  "annotation_source": "human_manual_annotation",
+  "author_confirmation": "554 images independently annotated by the author; no AI assistance used",
+  "annotator": "吕柏璞",
+  "source_xlsx": "E09_EXT_pose_occlusion_annotation_completed.xlsx (working copy; not redistributed)",
+  "formal_count": 554,
+  "qc_repeat_count": 56,
+  "pose_counts": {
+    "near_frontal": 434,
+    "oblique": 118,
+    "unknown": 2
+  },
+  "occlusion_counts": {
+    "visible_occlusion": 540,
+    "no_visible_occlusion": 14
+  },
+  "prior_AI_provenance_archived": true,
+  "qc_condition": "same annotator, same session; prior labels hidden in display but NOT independent double annotation between annotators",
+  "analysis_executed": true,
+  "accepted_and_sealed": true,
+  "paper_modified": false,
+  "E12_started": false,
+  "saved_at": "2026-11-26T10:51:50+08:00"
+}

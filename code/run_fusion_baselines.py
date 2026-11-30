@@ -1,3 +1,21 @@
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT; override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
+
 # -*- coding: utf-8 -*-
 """Fusion-strategy baselines for the CFF protocol — audit, equivalence diagnostic, Max-score.
 
@@ -32,7 +50,7 @@ try:
 except Exception:
     pass
 
-ROOT = r"D:\H2025_clean_restart"
+ROOT = _X('H2025_clean_restart')
 P3A = os.path.join(ROOT, "analysis", "stage_p3a")
 P3B = os.path.join(ROOT, "analysis", "stage_p3b")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")

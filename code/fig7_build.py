@@ -26,9 +26,20 @@ try:
 except Exception:
     pass
 
-P = r"D:\H2025_clean_restart"
-A = r"C:\CowReID_Archive\P5_FINAL_ARCHIVE_20260930_EXTRACTED"
-OUT = r"D:\CowReID_Paper\fig7_out"
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get("GLFV_ROOT") or _os.path.abspath(_os.path.join(_here, ".."))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+P = _os.environ.get("GLFV_H2025_ROOT") or _P("H2025_clean_restart")
+A = _os.environ.get("GLFV_ARCHIVE_ROOT") or _P("P5_FINAL_ARCHIVE")
+OUT = _P("fig7_out")
 os.makedirs(OUT, exist_ok=True)
 
 # ---------------------------------------------------------------- gather numbers
@@ -72,11 +83,10 @@ p_dino = json.load(open(os.path.join(P, "analysis", "stage_p4a",
 # additionally carries the frozen HesAffNet (AffNet + OriNet) and HardNet++ networks and
 # the fitted PCA-32/GMM-16 encoder.  Counting only the backbone understates our own
 # footprint, so the bar plots the full deployed total; the split is recorded in the JSON.
-LOCAL_W = r"D:\复现论文\reproduction\models"
+LOCAL_W = _os.environ.get("GLFV_MODELS_ROOT") or _P("local_fv_weights")
 p_local = sum(ck_params(os.path.join(LOCAL_W, f))
               for f in ("AffNet.pth", "OriNet.pth", "HardNet++.pth"))
-_cb = np.load(r"D:\CowReID_Paper\release\gl-fv-cattle-reid\configs"
-              r"\local_fv_pca32_gmm16_nowhiten_pool256_shared.npz", allow_pickle=True)
+_cb = np.load(_P("configs", "local_fv_pca32_gmm16_nowhiten_pool256_shared.npz"), allow_pickle=True)
 p_fv = int(_cb["center"].size + _cb["components"].size + _cb["means"].size
            + _cb["variances"].size + _cb["weights"].size)
 p_ours_total = p_ours + p_local + p_fv
@@ -113,10 +123,6 @@ plt.rcParams.update({"font.family": "Arial", "font.size": 8,
                      "svg.fonttype": "none", "pdf.fonttype": 42,
                      "pdf.compression": 6})
 
-# nature-figure panel-alignment gate (mandatory for multi-panel matplotlib figures)
-SKILL_SCRIPTS = r"C:\Users\LX\.workbuddy\skills\nature-figure\scripts"
-if SKILL_SCRIPTS not in sys.path:
-    sys.path.insert(0, SKILL_SCRIPTS)
 FIG_W = 165 / 25.4
 fig, axes = plt.subplots(1, 2, figsize=(FIG_W, 2.55), dpi=300)
 

@@ -1,0 +1,28 @@
+﻿quantity,condition,point_pp,ci_lo_pp,ci_hi_pp,B,seed,n_clusters,ci_note
+Robustness Interaction,D1,-3.0303,-9.8039,3.7737,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D2,-6.0606,-13.0161,-0.5048,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D3,-10.101,-19.2771,-3.6304,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D4,-4.3771,-7.9861,-0.6349,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D5,-3.0303,-8.5367,1.8868,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D6,-5.0505,-11.9298,2.381,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D7,-11.7845,-20.1391,-4.8485,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D8,-11.1111,-18.1598,-4.3011,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Robustness Interaction,D9,-10.7744,-19.5289,-2.4238,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D1,10.4377,4.1667,17.6993,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D1,0.6734,-6.5935,8.1481,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D2,7.4074,2.3525,12.3657,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D2,-0.6734,-12.157,9.0909,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D3,3.367,-3.8098,10.8974,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D3,5.3872,-5.0852,16.8627,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D4,9.0909,3.5714,15.9259,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D4,0.0,-11.0001,11.6667,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D5,10.4377,1.7094,20.721,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D5,-0.6734,-11.4198,9.5835,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D6,8.4175,2.0648,16.4752,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D6,-0.3367,-10.8911,11.1111,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D7,1.6835,-4.0124,7.7443,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D7,1.6835,-11.1111,15.0005,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D8,2.3569,-1.5686,7.6305,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D8,4.7138,-8.6538,20.4545,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Global,D9,2.6936,-3.7037,8.3333,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted
+Fusion - Local,D9,0.0,-7.9208,9.0196,10000,20261125,16,percentile interval for the point estimate; NOT Holm-adjusted

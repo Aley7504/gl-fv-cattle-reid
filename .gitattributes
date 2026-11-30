@@ -1,0 +1,20 @@
+* text=auto
+
+# binaries must never be line-ending converted
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.tif binary
+*.tiff binary
+*.pt binary
+*.npz binary
+*.zip binary
+
+# xml sources stay LF so the plate opens identically on every platform
+*.drawio text eol=lf
+*.svg text eol=lf
+*.cff text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf

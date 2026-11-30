@@ -1,3 +1,21 @@
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT; override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
+
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """Stage G —— 从零训练强全局基线（MobileNetV2 / ConvNeXt-Tiny + ArcFace）。
@@ -47,7 +65,7 @@ IMG_STD = [0.229, 0.224, 0.225]
 # 预训练权重只允许落在本项目自己的缓存目录（禁止读取旧工程 checkpoint）。
 import os as _os
 _os.environ.setdefault("TORCH_HOME",
-                       r"D:\H2025_clean_restart\models\global\_torch_home")
+                       _X('H2025_clean_restart', r'models', r'global', r'_torch_home'))
 
 
 def build_transform(train, imgsz):

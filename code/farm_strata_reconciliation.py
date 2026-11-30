@@ -21,10 +21,21 @@ This script does three things, using only the frozen result files:
 
 Read-only.  Writes one JSON summary next to the other result files.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
 import json
 from pathlib import Path
 
-RES = Path(r"D:\CowReID_Paper\release\gl-fv-cattle-reid\results")
+RES = Path(_P(r'release\gl-fv-cattle-reid\results'))
 m = json.load(open(RES / "farm_external_eval_metrics.json", encoding="utf-8"))
 
 st = m["stratified_seed42"]

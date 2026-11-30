@@ -1,0 +1,11 @@
+﻿strategy,K,effective_mean,effective_median,effective_min,effective_max,n_query,n_zero,global_r1,local_r1,fusion_r1,global_r5,local_r5,fusion_r5,global_mrr,local_mrr,fusion_mrr,fusion_minus_global_pp,fusion_minus_local_pp,sample
+S1_response_first,4,3.9899,4.0,3,4,99,0,39.3939,40.404,49.4949,88.5522,74.7475,91.9192,59.2438,54.9861,66.2096,10.101,9.0909,
+S1_response_first,8,7.9293,8.0,3,8,99,0,39.3939,42.4242,50.5051,88.5522,76.7677,91.2458,59.2438,57.8149,67.3697,11.1111,8.0808,
+S1_response_first,16,14.9192,16.0,3,16,99,0,39.3939,49.4949,51.1785,88.5522,76.7677,92.5926,59.2438,62.9205,68.2534,11.7845,1.6835,
+S1_response_first,32,22.6768,24.0,3,32,99,0,39.3939,53.5354,52.5253,88.5522,80.8081,91.9192,59.2438,65.436,68.7733,13.1313,-1.0101,
+S1_response_first,64,24.4141,24.0,3,60,99,0,39.3939,53.5354,52.862,88.5522,80.8081,91.9192,59.2438,65.2737,68.9862,13.468,-0.6734,
+S2_random,4,3.9899,4.0,3,4,99,0,39.3939,39.1919,48.6532,,,,,,,9.2593,9.4613,"10 realisations, mean over realisations"
+S2_random,8,7.9293,8.0,3,8,99,0,39.3939,45.1515,50.1347,,,,,,,10.7407,4.9832,"10 realisations, mean over realisations"
+S2_random,16,14.9192,16.0,3,16,99,0,39.3939,50.6061,52.0875,,,,,,,12.6936,1.4815,"10 realisations, mean over realisations"
+S2_random,32,22.6768,24.0,3,32,99,0,39.3939,53.7374,52.2896,,,,,,,12.8956,-1.4478,"10 realisations, mean over realisations"
+S2_random,64,24.4141,24.0,3,60,99,0,39.3939,53.5354,52.862,,,,,,,13.468,-0.6734,"K=64 keeps every descriptor, so S1 and S2 coincide"

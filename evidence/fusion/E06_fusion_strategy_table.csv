@@ -1,0 +1,4 @@
+﻿dataset,protocol,backbone,Global,Local,Max_score,RRF_k60,Rerank_K5,Rerank_K10,GL_FVF,shortlist_recall_K5,shortlist_recall_K10
+H2025,g1,MobileNetV2,31.21,27.37,32.73,35.22,32.39,29.53,37.1,76.13,90.88
+H2025,g3,MobileNetV2,37.34,44.34,40.77,49.39,46.6,45.69,50.64,83.77,96.6
+H2025,full,MobileNetV2,39.73,55.56,44.44,55.56,55.89,54.88,55.22,88.55,97.31

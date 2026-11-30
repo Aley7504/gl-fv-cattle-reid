@@ -13,6 +13,22 @@ Pre-registered design (experiment_plan.md):
     (64, 8) arm, because FV dim = 2 * K * D = 256 / 1024 / 4096, so the three
     requested configurations are NOT capacity-matched.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import json
 import sys
 import time
@@ -20,8 +36,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
-WORK = Path(r"D:\CowReID_Paper\strengthening_20261023")
+ROOT = Path(_X('H2025_clean_restart'))
+WORK = Path(_P(r'strengthening_20261023'))
 OUT = WORK / "results_raw" / "stage_d_pca_gmm"
 OUT.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(ROOT / "scripts"))

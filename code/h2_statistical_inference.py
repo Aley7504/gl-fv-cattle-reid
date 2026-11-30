@@ -33,6 +33,22 @@ Primary bootstrap（裁决 D8 / §7）：
 
 from __future__ import annotations
 
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
 import argparse
 import hashlib
 import json
@@ -41,7 +57,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
+ROOT = Path(_X('H2025_clean_restart'))
 INPUT_SEAL_PATH = ROOT / "locks" / "H2_EVALUATION_INPUT_SEAL.json"
 
 #: 唯一独立簇数（holdout 身份数）

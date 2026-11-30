@@ -1,0 +1,61 @@
+{
+ "figure": "4",
+ "title": "Local-feature Rank-1 gain versus enrollment gallery coverage",
+ "quantity": "Delta_R1 = Rank-1(Global+Local) - Rank-1(Global), percentage points",
+ "source": "reports/H2_EVALUATION_RESULT.json",
+ "point_estimate_key": "primary_contrast_R1.per_metric.<metric>.per_regime_delta.<regime>.delta_mean_over_repeats",
+ "ci_key": "net_rescue.<regime>.bootstrap.<metric>.ci95  (Delta_Rank-1 == rescue - damage, identical quantity)",
+ "bootstrap": {
+  "n_boot": 10000,
+  "seed": 20260917,
+  "identity_clusters": 16,
+  "repeats_averaged": 30
+ },
+ "gallery_images_total": {
+  "g1": 16,
+  "g3": 48,
+  "full": 72
+ },
+ "rows": [
+  {
+   "regime": "g1",
+   "n_repeats": 30,
+   "n_positive": 27,
+   "n_negative": 3,
+   "delta_pp": 5.892255892255892,
+   "ci_low_pp": 2.327027646750524,
+   "ci_high_pp": 9.428706199460912,
+   "macro_delta_pp": 5.7519841269841265,
+   "macro_ci_low_pp": 2.024578373015873,
+   "macro_ci_high_pp": 9.562586805555554,
+   "ci_excludes_zero": true
+  },
+  {
+   "regime": "g3",
+   "n_repeats": 30,
+   "n_positive": 30,
+   "n_negative": 0,
+   "delta_pp": 13.299663299663303,
+   "ci_low_pp": 7.1378905332393705,
+   "ci_high_pp": 19.7287984496124,
+   "macro_delta_pp": 13.861359126984127,
+   "macro_ci_low_pp": 7.372284226190475,
+   "macro_ci_high_pp": 21.16187375992063,
+   "ci_excludes_zero": true
+  },
+  {
+   "regime": "full",
+   "n_repeats": 30,
+   "n_positive": 30,
+   "n_negative": 0,
+   "delta_pp": 15.488215488215488,
+   "ci_low_pp": 6.451307429130009,
+   "ci_high_pp": 24.509803921568626,
+   "macro_delta_pp": 15.99702380952381,
+   "macro_ci_low_pp": 6.91468253968254,
+   "macro_ci_high_pp": 26.18055555555555,
+   "ci_excludes_zero": true
+  }
+ ],
+ "note": "Exploratory/inferential boundary: this figure is descriptive of the frozen primary contrast; H2b (interaction) was NOT supported. Trend increases monotonically with coverage."
+}

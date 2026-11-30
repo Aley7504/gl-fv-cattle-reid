@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this code or the farm frames, please cite the article below."
-title: "Global–Local Fisher Vector Fusion for Cattle Face Re-Identification: A Controlled Evaluation Across Enrollment Coverage"
+message: "If you use this code or the farm frames, please cite the article below and the archived release you used."
+title: "Global–Local Fisher Vector Fusion for Cattle Face Re-Identification: Complementarity and Performance Boundaries"
 authors:
   - family-names: "Lü"
     given-names: "Baipuhan"
@@ -8,6 +8,7 @@ authors:
     given-names: "Wei"
 year: 2026
 type: article
+version: "1.1.0"
 keywords:
   - cattle face re-identification
   - Fisher Vector
@@ -15,13 +16,19 @@ keywords:
   - ArcFace
   - precision livestock farming
 license: MIT
+# The v1.1.0 DOI is reserved in Zenodo but has not been published; do not cite it until
+# ZENODO_RESERVED_DOI_STEPS.md records the assigned value. Cite the concept DOI for the
+# collection or the latest published version DOI listed below.
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.23585335
-    description: "Archived code and frozen artefacts (v1.0.4)"
+    value: 10.5281/zenodo.23531193
+    description: "Concept DOI — all versions of the code and frozen artefacts"
+  - type: doi
+    value: 10.5281/zenodo.23680138
+    description: "Code and frozen artefacts, latest published version (v1.0.8)"
   - type: doi
     value: 10.5281/zenodo.23529142
-    description: "528 labelled farm frames (v1.0.0)"
+    description: "Labelled farm frames, 528-frame record (v1.0.0); the 480-frame correction has its own reserved DOI"
   - type: url
     value: "https://github.com/Aley7504/gl-fv-cattle-reid"
     description: "Development repository"

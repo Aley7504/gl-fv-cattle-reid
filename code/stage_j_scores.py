@@ -42,6 +42,22 @@ H2025 —— Stage J 评分器（裁决 K §4 / §5 / §6）
 
 from __future__ import annotations
 
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
 import argparse
 import hashlib
 import json
@@ -54,7 +70,7 @@ import numpy as np
 # 常量与路径
 # --------------------------------------------------------------------------------------
 
-ROOT = Path(r"D:\H2025_clean_restart")
+ROOT = Path(_X('H2025_clean_restart'))
 
 SPLITS_PATH = ROOT / "splits" / "h2025_clean_splits.json"
 REALIZATIONS_PATH = ROOT / "splits" / "h2_gallery_realizations.json"

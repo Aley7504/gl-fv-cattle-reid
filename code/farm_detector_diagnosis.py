@@ -4,6 +4,22 @@
 Diagnostics only: the production pipeline is untouched. The low-confidence sweep and the
 counterfactual crops are ANALYSIS ARTEFACTS, not pipeline settings.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import os, json, csv
 from pathlib import Path
 import numpy as np
@@ -11,12 +27,12 @@ import torch, cv2
 from torchvision import transforms
 from PIL import Image
 
-os.environ.setdefault("TORCH_HOME", r"D:\H2025_clean_restart\models\global\_torch_home")
-RUN = Path(r'D:\FarmReID_run')
-OUT = Path(r'D:\CowReID_Paper\analysis'); OUT.mkdir(parents=True, exist_ok=True)
-DET = Path(r'D:\H2025_clean_restart\analysis\stage_p2r_det1\runs\det1_yolov8n\weights\best.pt')
+os.environ.setdefault("TORCH_HOME", _X('H2025_clean_restart', r'models', r'global', r'_torch_home'))
+RUN = Path(_P(r'FarmReID_run'))
+OUT = Path(_P(r'analysis')); OUT.mkdir(parents=True, exist_ok=True)
+DET = Path(_X('H2025_clean_restart', r'analysis', r'stage_p2r_det1', r'runs', r'det1_yolov8n', r'weights', r'best.pt'))
 
-man = list(csv.DictReader(open(Path(r'D://FarmExternalEval//tmp_manifest.csv'), encoding='utf-8-sig')))
+man = list(csv.DictReader(open(Path(_P('FarmExternalEval', r'tmp_manifest.csv')), encoding='utf-8-sig')))
 paths = [r['image_path'] for r in man]
 ids = [r['identity'] for r in man]; splits = [r['split'] for r in man]
 uids = sorted(set(ids)); ix = {v: i for i, v in enumerate(uids)}
@@ -50,7 +66,7 @@ for conf in (0.05, 0.10, 0.15, 0.20, 0.25):
     print(f'  conf {conf:.2f}: {h}/{len(paths)} = {h/len(paths)*100:.1f}%')
 
 # geometry of the production boxes (conf 0.25)
-roi = json.load(open(Path(r'D://FarmExternalEval//roi_44.json'), encoding='utf-8'))['records']
+roi = json.load(open(Path(_P('FarmExternalEval', r'roi_44.json')), encoding='utf-8'))['records']
 geo = []
 for rec in roi:
     if not rec['detected']:
@@ -127,7 +143,7 @@ def prep(path, mode):
 tf = transforms.Compose([transforms.ToTensor(), transforms.Normalize(IM_MEAN, IM_STD)])
 
 def embed(paths_, mode, seed):
-    ck = torch.load(rf'D:\H2025_clean_restart\models\global\mobilenetv2_s{seed}_img112_emb128\best.pt',
+    ck = torch.load(rf_X('H2025_clean_restart', r'models', r'global', r'mobilenetv2_s{seed}_img112_emb128', r'best.pt'),
                     map_location='cpu', weights_only=False)
     net = build_model(ck['config']['n_classes']); net.load_state_dict(ck['state_dict']); net.eval().to(dev)
     out = []
@@ -166,7 +182,7 @@ for mode in ('squash', 'letterbox', 'topcenter60', 'topcenter40'):
     print(f'  {mode:14} R1 {loc[mode]["rank1_mean3"]:.4f}  {loc[mode]["per_seed"]}')
 
 # recognition by detector outcome (production pipeline features)
-feat = np.load(Path(r'D:\FarmExternalEval\features_44.npz'))
+feat = np.load(Path(_P('FarmExternalEval', r'features_44.npz')))
 det_q = det[qi]
 sub = {'detected': det_q, 'fallback': ~det_q}
 byloc = {}

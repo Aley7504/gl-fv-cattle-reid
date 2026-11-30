@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="89.33333333333333mm" viewBox="0 0 453.5433070866142 253.22834645669298">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="50" y="5" width="7" height="7" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.5"/>
+<text x="60" y="8.5" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Training / Reference / Gallery</text>
+<rect x="177" y="5" width="7" height="7" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.5"/>
+<text x="187" y="8.5" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Test / Query</text>
+<rect x="241" y="5" width="7" height="7" rx="0" fill="#55856B" stroke="#111111" stroke-width="0.5"/>
+<text x="251" y="8.5" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Evaluation protocol</text>
+<rect x="334" y="5" width="7" height="7" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.5"/>
+<text x="344" y="8.5" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Inner-validation</text>
+<rect x="4" y="20" width="220.2716535433071" height="109" rx="4" fill="#FFFFFF" stroke="#C7CBCD" stroke-width="0.5"/>
+<rect x="229.2716535433071" y="20" width="220.2716535433071" height="109" rx="4" fill="#FFFFFF" stroke="#C7CBCD" stroke-width="0.5"/>
+<rect x="4" y="132" width="220.2716535433071" height="117" rx="4" fill="#FFFFFF" stroke="#C7CBCD" stroke-width="0.5"/>
+<rect x="229.2716535433071" y="132" width="220.2716535433071" height="117" rx="4" fill="#FFFFFF" stroke="#C7CBCD" stroke-width="0.5"/>
+<text x="114.13582677165356" y="29.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="11" font-weight="700" fill="#111111">(a) Holstein2025</text>
+<text x="114.13582677165356" y="42.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Controlled benchmark</text>
+<text x="339.40748031496065" y="29.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="11" font-weight="700" fill="#111111">(b) CFF</text>
+<text x="339.40748031496065" y="42.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Cross-fold fitted replication</text>
+<text x="114.13582677165356" y="141.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="11" font-weight="700" fill="#111111">(c) Farm</text>
+<text x="114.13582677165356" y="154.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Single-session, within-video evaluation</text>
+<text x="339.40748031496065" y="140.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="11" font-weight="700" fill="#111111">(d) ReCowGnition</text>
+<text x="339.40748031496065" y="152.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Cross-session evaluation</text>
+<text x="114.13582677165356" y="54.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8.5" font-weight="400" fill="#111111">80 identities (identity-disjoint split)</text>
+<rect x="12" y="61" width="118" height="14" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.5"/>
+<rect x="130" y="61" width="40" height="14" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.5"/>
+<rect x="170" y="61" width="46" height="14" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.5"/>
+<text x="71.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#FFFFFF">56 training</text>
+<text x="150.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#FFFFFF">8 inner-val</text>
+<text x="193.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#FFFFFF">16 test</text>
+<polyline points="170,76.5 170,78.5 191,78.5 193,80 195,78.5 216,78.5 216,76.5" fill="none" stroke="#111111" stroke-width="0.5"/>
+<polyline points="193,80 193,81.5 114,81.5 114,88" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<polygon points="114,88 115.25,85.0 112.75,85.0" fill="#65717C"/>
+<text x="114.13582677165356" y="94.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8.5" font-weight="400" fill="#111111">99 query images · 72 full-gallery images</text>
+<rect x="12" y="100" width="61" height="27" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="42.5" y="105.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="700" fill="#111111">g1</text>
+<text x="42.5" y="113.52" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">1 gallery image</text>
+<text x="42.5" y="122.47999999999999" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">per identity</text>
+<rect x="77" y="100" width="75" height="27" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="114.5" y="105.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="700" fill="#111111">g3</text>
+<text x="114.5" y="113.52" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Up to 3 gallery</text>
+<text x="114.5" y="122.47999999999999" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">images per identity</text>
+<rect x="156" y="100" width="60" height="27" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="186.0" y="105.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="700" fill="#111111">Full</text>
+<text x="186.0" y="118.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Full gallery</text>
+<text x="339.40748031496065" y="54.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8.5" font-weight="400" fill="#111111">256 identities · 5 folds × 3 seeds</text>
+<text x="267.27165354330714" y="67.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">F1</text>
+<text x="281.4716535433071" y="67.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">F2</text>
+<text x="295.6716535433071" y="67.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">F3</text>
+<text x="309.87165354330716" y="67.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">F4</text>
+<text x="324.07165354330715" y="67.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">F5</text>
+<text x="234.2716535433071" y="77.5" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Split 1</text>
+<rect x="261.27165354330714" y="73.0" width="12" height="8.3" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.45"/>
+<rect x="275.4716535433071" y="73.0" width="12" height="8.3" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.45"/>
+<rect x="289.6716535433071" y="73.0" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="303.87165354330716" y="73.0" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="318.07165354330715" y="73.0" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<text x="234.2716535433071" y="87.7" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Split 2</text>
+<rect x="261.27165354330714" y="83.2" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="275.4716535433071" y="83.2" width="12" height="8.3" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.45"/>
+<rect x="289.6716535433071" y="83.2" width="12" height="8.3" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.45"/>
+<rect x="303.87165354330716" y="83.2" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="318.07165354330715" y="83.2" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<text x="234.2716535433071" y="97.9" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Split 3</text>
+<rect x="261.27165354330714" y="93.4" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="275.4716535433071" y="93.4" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="289.6716535433071" y="93.4" width="12" height="8.3" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.45"/>
+<rect x="303.87165354330716" y="93.4" width="12" height="8.3" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.45"/>
+<rect x="318.07165354330715" y="93.4" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<text x="234.2716535433071" y="108.1" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Split 4</text>
+<rect x="261.27165354330714" y="103.6" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="275.4716535433071" y="103.6" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="289.6716535433071" y="103.6" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="303.87165354330716" y="103.6" width="12" height="8.3" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.45"/>
+<rect x="318.07165354330715" y="103.6" width="12" height="8.3" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.45"/>
+<text x="234.2716535433071" y="118.3" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Split 5</text>
+<rect x="261.27165354330714" y="113.8" width="12" height="8.3" rx="0" fill="#8D939E" stroke="#111111" stroke-width="0.45"/>
+<rect x="275.4716535433071" y="113.8" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="289.6716535433071" y="113.8" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="303.87165354330716" y="113.8" width="12" height="8.3" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.45"/>
+<rect x="318.07165354330715" y="113.8" width="12" height="8.3" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.45"/>
+<text x="392.9074803149607" y="64.52" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Fold-specific model training</text>
+<text x="392.9074803149607" y="73.47999999999999" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">and codebook fitting</text>
+<polyline points="332.07165354330715,99 340.27165354330714,99" fill="none" stroke="#858B95" stroke-width="0.55"/>
+<polygon points="340.27165354330714,99 337.27165354330714,97.75 338.07165354330715,99.0 337.27165354330714,100.25" fill="#858B95"/>
+<rect x="342.27165354330714" y="80" width="101.27165354330711" height="47" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="392.9074803149607" y="85.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="700" fill="#111111">Pooled across five folds:</text>
+<circle cx="348.27165354330714" cy="94" r="2.6" fill="#50769D" stroke="#111111" stroke-width="0.5"/>
+<text x="354.27165354330714" y="94.0" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">768 gallery images</text>
+<circle cx="348.27165354330714" cy="103" r="2.6" fill="#CE802E" stroke="#111111" stroke-width="0.5"/>
+<text x="354.27165354330714" y="103.0" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">1,104 query images</text>
+<polyline points="346.27165354330714,108 439.5433070866143,108" fill="none" stroke="#A9BFAD" stroke-width="0.4"/>
+<circle cx="348.27165354330714" cy="114" r="2.6" fill="#55856B" stroke="#111111" stroke-width="0.5"/>
+<text x="354.27165354330714" y="114.0" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">3,312 evaluation events</text>
+<text x="392.9074803149607" y="123.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">across three seeds</text>
+<rect x="64" y="163" width="113" height="12" rx="0" fill="#D0D2D6" stroke="#111111" stroke-width="0.5"/>
+<text x="120.5" y="169.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">44 recorded videos</text>
+<polyline points="46,176 46,185" fill="none" stroke="#858B95" stroke-width="0.55"/>
+<polygon points="46,185 47.25,182.0 46.0,182.8 44.75,182.0" fill="#858B95"/>
+<text x="127.0" y="181.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Remove 4 duplicate clips</text>
+<rect x="64" y="187" width="113" height="12" rx="0" fill="#D0D2D6" stroke="#111111" stroke-width="0.5"/>
+<text x="120.5" y="193.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">40 unique videos</text>
+<polyline points="46,200 46,209" fill="none" stroke="#858B95" stroke-width="0.55"/>
+<polygon points="46,209 47.25,206.0 46.0,206.8 44.75,206.0" fill="#858B95"/>
+<text x="127.0" y="205.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Within each video</text>
+<rect x="12" y="211" width="93" height="12" rx="0" fill="#50769D" stroke="#111111" stroke-width="0.5"/>
+<text x="58.5" y="217.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#FFFFFF">6 gallery frames</text>
+<text x="114.0" y="217.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="10" font-weight="700" fill="#111111">+</text>
+<rect x="123" y="211" width="93" height="12" rx="0" fill="#CE802E" stroke="#111111" stroke-width="0.5"/>
+<text x="169.5" y="217.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#FFFFFF">6 query frames</text>
+<polyline points="46,224 46,232" fill="none" stroke="#858B95" stroke-width="0.55"/>
+<polygon points="46,232 47.25,229.0 46.0,229.8 44.75,229.0" fill="#858B95"/>
+<text x="127.0" y="229.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Pooled evaluation</text>
+<rect x="12" y="235" width="204" height="11" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="114.0" y="240.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">240 gallery frames + 240 query frames = 480 frames</text>
+<text x="339.40748031496065" y="162.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">161 candidate identities · 6,838 images · 5 sessions</text>
+<rect x="237.2716535433071" y="168" width="37" height="12" rx="2" fill="#DFE7EE" stroke="#111111" stroke-width="0.5"/>
+<text x="255.7716535433071" y="174.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">S1</text>
+<rect x="278.77165354330714" y="168" width="37" height="12" rx="2" fill="#DFE7EE" stroke="#111111" stroke-width="0.5"/>
+<text x="297.27165354330714" y="174.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">S2</text>
+<rect x="320.27165354330714" y="168" width="37" height="12" rx="2" fill="#DFE7EE" stroke="#111111" stroke-width="0.5"/>
+<text x="338.77165354330714" y="174.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">S3</text>
+<rect x="361.77165354330714" y="168" width="37" height="12" rx="2" fill="#DFE7EE" stroke="#111111" stroke-width="0.5"/>
+<text x="380.27165354330714" y="174.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">S4</text>
+<rect x="403.27165354330714" y="168" width="37" height="12" rx="2" fill="#E7E7E9" stroke="#111111" stroke-width="0.5"/>
+<text x="421.77165354330714" y="174.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="9" font-weight="400" fill="#111111">S5</text>
+<polyline points="255.7716535433071,181 255.7716535433071,183 423.0433070866142,183 423.0433070866142,181" fill="none" stroke="#65717C" stroke-width="0.65"/>
+<polyline points="278.83956692913387,183 278.83956692913387,190.5" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<polygon points="278.83956692913387,190.5 280.08956692913387,187.5 277.58956692913387,187.5" fill="#65717C"/>
+<polyline points="384.97539370078744,183 384.97539370078744,190.5" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<polygon points="384.97539370078744,190.5 386.22539370078744,187.5 383.72539370078744,187.5" fill="#65717C"/>
+<rect x="236.2716535433071" y="192" width="85.13582677165356" height="47" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<rect x="327.40748031496065" y="192" width="115.13582677165356" height="47" rx="3" fill="#E1EEDF" stroke="#55856B" stroke-width="0.7"/>
+<text x="268.77165354330714" y="197.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="10" font-weight="700" fill="#111111">I</text>
+<text x="278.77165354330714" y="200.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">ALL</text>
+<text x="239.2716535433071" y="216.52" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">• 6,838 queries</text>
+<text x="239.2716535433071" y="225.48000000000002" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">• Exclude query itself</text>
+<text x="373.90748031496065" y="197.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="10" font-weight="700" fill="#111111">I</text>
+<text x="382.40748031496065" y="200.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">CS</text>
+<text x="330.40748031496065" y="207.56" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">• 4,970 valid queries</text>
+<text x="330.40748031496065" y="216.52" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">• 92 eligible query identities</text>
+<text x="330.40748031496065" y="225.48000000000002" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">• Exclude same-identity,</text>
+<text x="330.40748031496065" y="234.44" text-anchor="start" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">  same-session gallery images</text>
+<text x="339.40748031496065" y="244.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="8" font-weight="400" fill="#111111">Same-session distractors from other identities are retained.</text>
+</svg>

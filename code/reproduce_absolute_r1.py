@@ -5,11 +5,27 @@ Read-only: rebuilds per-query ranks with the frozen evaluation program
 (stage_j_scores.holdout_ranks) and applies the frozen metric functions.
 No model, no feature, no split is modified; nothing is written to the project.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import importlib.util, sys, json
 from pathlib import Path
 import numpy as np
 
-ROOT = Path(r'D:\H2025_clean_restart')
+ROOT = Path(_X('H2025_clean_restart'))
 sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location("h2025_stage_j_scores", ROOT / 'scripts' / 'stage_j_scores.py')
 SJ = importlib.util.module_from_spec(spec); sys.modules['h2025_stage_j_scores'] = SJ
@@ -63,7 +79,7 @@ for regime in ('g1', 'g3', 'full'):
     print(f"  Fusion : R1 {C['rank1']:.4f}  Macro {C['macro_rank1']:.4f}  MRR {C['mrr']:.4f}")
     print(f"  Delta  : R1 {g['delta_rank1_pp']:+.2f} pp | Macro {g['delta_macro_pp']:+.2f} | MRR {g['delta_mrr_pp']:+.2f}")
 
-dst = Path(r'D:\CowReID_Paper\analysis\absolute_r1_from_frozen.json')
+dst = Path(_P(r'analysis\absolute_r1_from_frozen.json'))
 dst.parent.mkdir(parents=True, exist_ok=True)
 dst.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
 print('\nWROTE', dst)

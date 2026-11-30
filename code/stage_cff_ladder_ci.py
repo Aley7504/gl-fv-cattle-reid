@@ -14,6 +14,22 @@ from the same frozen inputs and adds:
 Validation: the k = 3 rung must reproduce the sealed primary contrast
 (+3.74 pp pooled, +3.75 pp fold-mean).
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import csv
 import itertools
 import json
@@ -21,8 +37,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
-OUT = Path(r"D:\CowReID_Paper\strengthening_20261023\results_raw\stage_cff_ladder_ci")
+ROOT = Path(_X('H2025_clean_restart'))
+OUT = Path(_P(r'strengthening_20261023\results_raw\stage_cff_ladder_ci'))
 OUT.mkdir(parents=True, exist_ok=True)
 SEEDS = (42, 43, 44)
 B = 10000

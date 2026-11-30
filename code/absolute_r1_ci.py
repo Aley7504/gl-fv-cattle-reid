@@ -2,11 +2,27 @@
 """Absolute Rank-1 for Global / Local / Fusion with identity-cluster bootstrap CIs
 and per-seed point estimates. Read-only: frozen ranks, frozen metric functions.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import importlib.util, sys, json
 from pathlib import Path
 import numpy as np
 
-ROOT = Path(r'D:\H2025_clean_restart')
+ROOT = Path(_X('H2025_clean_restart'))
 sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location("h2025_stage_j_scores", ROOT / 'scripts' / 'stage_j_scores.py')
 SJ = importlib.util.module_from_spec(spec); sys.modules['h2025_stage_j_scores'] = SJ
@@ -63,6 +79,6 @@ for regime in ('g1', 'g3', 'full'):
         v = out['regimes'][regime][k]
         print(f"  {k:7} R1 {v['rank1']:.4f}  CI {v['ci95']}  per-seed {v['per_seed']}")
 
-dst = Path(r'D:\CowReID_Paper\analysis\absolute_r1_bootstrap_ci.json')
+dst = Path(_P(r'analysis\absolute_r1_bootstrap_ci.json'))
 dst.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
 print('\nWROTE', dst)

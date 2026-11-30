@@ -27,6 +27,22 @@ H2025 —— H2 正式评估的**唯一入口**（导师裁决 L 步骤 8-9）
 
 from __future__ import annotations
 
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
 import argparse
 import importlib.util
 import json
@@ -36,7 +52,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
+ROOT = Path(_X('H2025_clean_restart'))
 REPORTS = ROOT / "reports"
 INPUT_SEAL = ROOT / "locks" / "H2_EVALUATION_INPUT_SEAL.json"
 LOCKED_HOLDOUT = "locked holdout with accidental global-metric leakage"

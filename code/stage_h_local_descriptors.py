@@ -1,3 +1,21 @@
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT; override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
+
+
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """Stage H —— 重算局部描述子（HesAffNet + HardNet++，全冻结）。
@@ -42,7 +60,7 @@ if not VENDOR.is_dir():
     VENDOR = C.ROOT / "third_party" / "local_fv" / "hesaff_pytorch"
 sys.path.insert(0, str(VENDOR))
 
-WEIGHT_DIR = Path(r"D:\复现论文\reproduction\models")
+WEIGHT_DIR = Path(_X('reproduction', r'reproduction', r'models'))
 W_AFFNET = WEIGHT_DIR / "AffNet.pth"
 W_HARDNET = WEIGHT_DIR / "HardNet++.pth"
 W_ORINET_CANDIDATES = [WEIGHT_DIR / "OriNet.pth", WEIGHT_DIR / "OriNet_weights.pth"]
@@ -50,7 +68,7 @@ W_ORINET_CANDIDATES = [WEIGHT_DIR / "OriNet.pth", WEIGHT_DIR / "OriNet_weights.p
 # --------------------------------------------------------------------------- #
 # 检测器参数 —— **必须与作者 Norppa 权威配置一致**
 #
-# 来源：`D:\复现论文\Norppa\config.py` 的 config["hesaff_args"]
+# 来源：Norppa 权威配置 config.py 的 config["hesaff_args"]
 #       + `Norppa/reidentification/hesaff_pytorch/HessianAffinePatches.py`
 #         的 extract_hesaff_patches() 函数默认值（配置未覆盖者取默认）。
 #

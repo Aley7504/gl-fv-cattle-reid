@@ -1,0 +1,518 @@
+{
+  "pdf": "D:\\CowReID_Paper\\fig_field\\fig2_protocol.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 30,
+  "text_trace_count": 18,
+  "stroke_path_count": 20,
+  "filled_region_count": 11,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 20,
+    "warn": 2,
+    "contained_fill_overlays": 27,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-page-clipping",
+      "page": 1,
+      "message": "Text extends beyond the final PDF page boundary",
+      "text": "All date and session labels are derived from filenames and are not independently verified. No official, clean, temporal, session-disjointor cross-day status is claimed. Only arm contrasts are reported; external evidence rests on an independent-dataset replication and a same-protocol comparator comparison.",
+      "text_bbox": [
+        41.38582992553711,
+        329.4122314453125,
+        645.7255859375,
+        345.2862548828125
+      ],
+      "other_text": null,
+      "other_bbox": [
+        0.0,
+        0.0,
+        538.5827026367188,
+        351.4960632324219
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        17
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "All date and session labels are derived from filenames and are not independently verified. No official, clean, temporal, session-disjoint",
+      "text_bbox": [
+        41.38582992553711,
+        329.4122314453125,
+        645.7255859375,
+        345.2862548828125
+      ],
+      "other_text": null,
+      "other_bbox": [
+        34.015750885009766,
+        317.48028564453125,
+        521.5748291015625,
+        346.9606018066406
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        20
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "or cross-day status is claimed. Only arm contrasts are reported; external evidence rests on an independent-dataset replication and a same-pro",
+      "text_bbox": [
+        41.38582992553711,
+        335.0267639160156,
+        541.1870727539062,
+        345.9322204589844
+      ],
+      "other_text": null,
+      "other_bbox": [
+        34.015750885009766,
+        317.48028564453125,
+        521.5748291015625,
+        346.9606018066406
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        20
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "train_pool — 56 identities · 2,454 images",
+      "text_bbox": [
+        41.38582992553711,
+        108.30984497070312,
+        246.5098114013672,
+        124.75079345703125
+      ],
+      "other_text": "inner_val — 8 identities · 72 images (gallery 35 / query 37)",
+      "other_bbox": [
+        41.38582992553711,
+        114.4913101196289,
+        246.5098114013672,
+        125.39676666259766
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "gallery = earliest filename-derived date label; query = latest;",
+      "text_bbox": [
+        41.38582992553711,
+        153.09725952148438,
+        251.3672637939453,
+        177.47520446777344
+      ],
+      "other_text": "gallery label ordered before query label; sets are disjoint;",
+      "other_bbox": [
+        41.38582992553711,
+        159.27871704101562,
+        240.779296875,
+        170.18417358398438
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "gallery = earliest filename-derived date label; query = latest;",
+      "text_bbox": [
+        41.38582992553711,
+        153.09725952148438,
+        251.3672637939453,
+        177.47520446777344
+      ],
+      "other_text": "caps: 5 per identity (gallery), 12 (query)",
+      "other_bbox": [
+        41.38582992553711,
+        167.21572875976562,
+        179.45005798339844,
+        178.12118530273438
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 27.2% of the smaller box",
+      "text": "gallery label ordered before query label; sets are disjoint;",
+      "text_bbox": [
+        41.38582992553711,
+        159.27871704101562,
+        240.779296875,
+        170.18417358398438
+      ],
+      "other_text": "caps: 5 per identity (gallery), 12 (query)",
+      "other_bbox": [
+        41.38582992553711,
+        167.21572875976562,
+        179.45005798339844,
+        178.12118530273438
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Global: MobileNetV2 + ArcFace → 128-D L2-normalized embedding",
+      "text_bbox": [
+        41.38582992553711,
+        198.4515838623047,
+        315.30780029296875,
+        238.70355224609375
+      ],
+      "other_text": "Local: HesAffNet → HardNet → response-selected Top-64 → PCA32/GMM16",
+      "other_bbox": [
+        41.38582992553711,
+        204.0661163330078,
+        315.30780029296875,
+        214.97157287597656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Global: MobileNetV2 + ArcFace → 128-D L2-normalized embedding",
+      "text_bbox": [
+        41.38582992553711,
+        198.4515838623047,
+        315.30780029296875,
+        238.70355224609375
+      ],
+      "other_text": "Fisher Vector (1024-D); codebooks fitted on train_pool only",
+      "other_bbox": [
+        41.38582992553711,
+        212.0031280517578,
+        249.16078186035156,
+        222.90858459472656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Global: MobileNetV2 + ArcFace → 128-D L2-normalized embedding",
+      "text_bbox": [
+        41.38582992553711,
+        198.4515838623047,
+        315.30780029296875,
+        238.70355224609375
+      ],
+      "other_text": "→ score-level fusion, fixed alpha = 0.5, applied only when both images",
+      "other_bbox": [
+        41.38582992553711,
+        220.50706481933594,
+        289.5363464355469,
+        231.4125213623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "Global: MobileNetV2 + ArcFace → 128-D L2-normalized embedding",
+      "text_bbox": [
+        41.38582992553711,
+        198.4515838623047,
+        315.30780029296875,
+        238.70355224609375
+      ],
+      "other_text": "carry valid local descriptors; otherwise fall back to the global score",
+      "other_bbox": [
+        41.38582992553711,
+        228.44407653808594,
+        273.8448791503906,
+        239.3495330810547
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 27.2% of the smaller box",
+      "text": "Local: HesAffNet → HardNet → response-selected Top-64 → PCA32/GMM16",
+      "text_bbox": [
+        41.38582992553711,
+        204.0661163330078,
+        315.30780029296875,
+        214.97157287597656
+      ],
+      "other_text": "Fisher Vector (1024-D); codebooks fitted on train_pool only",
+      "other_bbox": [
+        41.38582992553711,
+        212.0031280517578,
+        249.16078186035156,
+        222.90858459472656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 22.0% of the smaller box",
+      "text": "Fisher Vector (1024-D); codebooks fitted on train_pool only",
+      "text_bbox": [
+        41.38582992553711,
+        212.0031280517578,
+        249.16078186035156,
+        222.90858459472656
+      ],
+      "other_text": "→ score-level fusion, fixed alpha = 0.5, applied only when both images",
+      "other_bbox": [
+        41.38582992553711,
+        220.50706481933594,
+        289.5363464355469,
+        231.4125213623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 27.2% of the smaller box",
+      "text": "→ score-level fusion, fixed alpha = 0.5, applied only when both images",
+      "text_bbox": [
+        41.38582992553711,
+        220.50706481933594,
+        289.5363464355469,
+        231.4125213623047
+      ],
+      "other_text": "carry valid local descriptors; otherwise fall back to the global score",
+      "other_bbox": [
+        41.38582992553711,
+        228.44407653808594,
+        273.8448791503906,
+        239.3495330810547
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "identity-level max aggregation over the 16 holdout identities",
+      "text_bbox": [
+        41.38582992553711,
+        256.8453063964844,
+        296.58441162109375,
+        272.71929931640625
+      ],
+      "other_text": "locked paired identity-cluster bootstrap (B = 10,000; 16 clusters; 95% CI)",
+      "other_bbox": [
+        41.38582992553711,
+        262.4598083496094,
+        296.58441162109375,
+        273.3652648925781
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "exact duplicates 0 · perceptual candidates 5 (all different-identity,",
+      "text_bbox": [
+        41.38582992553711,
+        295.9634094238281,
+        278.4721374511719,
+        311.2705078125
+      ],
+      "other_text": "confirmed distinct) · same-clip frames within 10: 0 · gallery×query: 0",
+      "other_bbox": [
+        41.38582992553711,
+        301.0110168457031,
+        278.4721374511719,
+        311.9164733886719
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "All date and session labels are derived from filenames and are not independently verified. No official, clean, temporal, session-disjoint",
+      "text_bbox": [
+        41.38582992553711,
+        329.4122314453125,
+        645.7255859375,
+        345.2862548828125
+      ],
+      "other_text": "or cross-day status is claimed. Only arm contrasts are reported; external evidence rests on an independent-dataset replication and a same-pro",
+      "other_bbox": [
+        41.38582992553711,
+        335.0267639160156,
+        541.1870727539062,
+        345.9322204589844
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Source-defined 20-identity test",
+      "text_bbox": [
+        364.53546142578125,
+        64.65629577636719,
+        472.1771545410156,
+        88.46732330322266
+      ],
+      "other_text": "cohort: gallery1 127 + query1",
+      "other_bbox": [
+        364.53546142578125,
+        70.27083587646484,
+        467.5498962402344,
+        81.1762924194336
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 94.1% of the smaller box",
+      "text": "Source-defined 20-identity test",
+      "text_bbox": [
+        364.53546142578125,
+        64.65629577636719,
+        472.1771545410156,
+        88.46732330322266
+      ],
+      "other_text": "167 = 294 images, excluded",
+      "other_bbox": [
+        364.53546142578125,
+        78.20783996582031,
+        464.02587890625,
+        89.11329650878906
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 27.2% of the smaller box",
+      "text": "cohort: gallery1 127 + query1",
+      "text_bbox": [
+        364.53546142578125,
+        70.27083587646484,
+        467.5498962402344,
+        81.1762924194336
+      ],
+      "other_text": "167 = 294 images, excluded",
+      "other_bbox": [
+        364.53546142578125,
+        78.20783996582031,
+        464.02587890625,
+        89.11329650878906
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "All date and session labels are derived from filenames and are not independently verified. No official, clean, temporal, session-disjoint",
+      "text_bbox": [
+        41.38582992553711,
+        329.4122314453125,
+        645.7255859375,
+        345.2862548828125
+      ],
+      "other_text": null,
+      "other_bbox": [
+        34.015750885009766,
+        317.48028564453125,
+        521.5748291015625,
+        346.9606018066406
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        20
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "or cross-day status is claimed. Only arm contrasts are reported; external evidence rests on an independent-dataset replication and a same-pro",
+      "text_bbox": [
+        41.38582992553711,
+        335.0267639160156,
+        541.1870727539062,
+        345.9322204589844
+      ],
+      "other_text": null,
+      "other_bbox": [
+        34.015750885009766,
+        317.48028564453125,
+        521.5748291015625,
+        346.9606018066406
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        20
+      ]
+    }
+  ]
+}

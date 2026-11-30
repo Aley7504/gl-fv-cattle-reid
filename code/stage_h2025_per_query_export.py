@@ -8,6 +8,22 @@ export writes one row per (regime, realization, train seed, query) with the rank
 the true identity for the global and the fused arm, and is validated by
 recomputing the primary contrast and its bootstrap interval from the exported file.
 """
+
+import os as _os
+
+_here = _os.path.dirname(_os.path.abspath(__file__))
+GLFV_ROOT = _os.environ.get('GLFV_ROOT') or _os.path.abspath(_os.path.join(_here, '..'))
+
+
+def _P(*parts):
+    """Resolve a study-relative path against GLFV_ROOT (set it to your working tree)."""
+    return _os.path.join(GLFV_ROOT, *parts)
+
+def _X(*parts):
+    """Resolve a path next to GLFV_ROOT (external study tree); override with GLFV_EXTERNAL_ROOT."""
+    base = _os.environ.get('GLFV_EXTERNAL_ROOT') or _os.path.dirname(GLFV_ROOT)
+    return _os.path.join(base, *parts)
+
 import csv
 import json
 import sys
@@ -15,8 +31,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\H2025_clean_restart")
-WORK = Path(r"D:\CowReID_Paper\strengthening_20261023")
+ROOT = Path(_X('H2025_clean_restart'))
+WORK = Path(_P(r'strengthening_20261023'))
 OUT = WORK / "results_raw" / "stage_h2025_per_query"
 OUT.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(ROOT / "scripts"))

@@ -23,3 +23,8 @@ are 560 px wide.
 clips / 480 frames (240 gallery, 240 query). The duplicate clip numbers are recording artefacts, not distinct
 animals. See `docs/FARM_CORRECTION_NOTE.md` in the code repository for the per-frame SHA-256 evidence. This
 v1.0.0 record stays public and unchanged; the correction is a new version with its own DOI.
+
+**Licence decision for the correction (2026-11-30)** — the authors decided that the correction version continues
+under **CC BY-NC 4.0**, on the basis that the farm owner's permission covers redistribution of frames derived
+from the recorded clips. The correction therefore carries the same terms as this record: non-commercial
+research use, attribution, no attempt to re-identify the farm or the animals beyond the supplied labels.

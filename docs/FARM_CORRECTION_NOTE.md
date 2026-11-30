@@ -80,10 +80,13 @@ root (`frames/<clip>/<file>.jpg`); the absolute paths of the working machine are
 
 ## 6. Licence and authorisation
 
-The v1.0.0 record is licensed **CC BY-NC 4.0**. Whether the correction continues under the same licence
-depends on the farm owner's permission covering redistribution of derived frames; that confirmation belongs to
-the authors and is recorded in the release gate. Until it is confirmed, the archive may be prepared locally
-but **must not be published**.
+The v1.0.0 record is licensed **CC BY-NC 4.0**. On 2026-11-30 the authors decided that the correction continues
+under the same licence, on the basis that the farm owner's permission covers redistribution of frames derived
+from the recorded clips. The correction therefore carries identical terms: non-commercial research use,
+attribution, and no attempt to re-identify the farm or the animals beyond the supplied labels.
+
+The archive may therefore be published as CC BY-NC 4.0 once the release itself is authorised; until then it stays
+local.
 
 ## 7. How the manuscript refers to this
 

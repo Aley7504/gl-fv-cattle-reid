@@ -18,15 +18,12 @@ requiring the authors.
 
 ## 2. Farm image publication authorisation
 
-The frames were recorded with the farm owner's permission. **Only the authors can confirm that this permission
-covers public redistribution of derived frames.** Until it is confirmed:
+The frames were recorded with the farm owner's permission. On **2026-11-30 the authors confirmed** that this
+permission covers public redistribution and that the correction continues under **CC BY-NC 4.0**
+(`DATA_LICENSE.md`, "Licence decision for the correction"). The archive may be published under those terms once
+the release itself is authorised.
 
-* `farm480/farm_frames_480.zip` stays local and is **not** uploaded;
-* the Zenodo Farm draft may be prepared but not published;
-* if the permission covers research use only, the record must switch to a contact-based access statement and
-  ship the manifest + hashes only.
-
-Status: **blocked on author confirmation.**
+Status: **licence confirmed.** Publication still waits on the overall release authorisation (item 7).
 
 ## 3. Sensitive information in the public package
 
@@ -77,10 +74,11 @@ supporting a claim it does not contain.
 
 | Item | Who | State |
 |---|---|---|
-| Farm redistribution permission | author | ☐ pending |
-| Third-party licence for `third_party/local_fv/` | author | ☐ pending |
-| Public scope (what may be public at all) | author | ☐ pending |
+| Farm redistribution permission + CC BY-NC 4.0 continuation | author, 2026-11-30 | **confirmed** |
+| Third-party licence for `third_party/local_fv/` | author | ☐ pending — continues the v1.0.8 practice (vendored, provenance note kept, not relicensed) |
+| Public scope (what may be public at all) | author | ☐ pending — implemented as the exclusion list in the release ruling |
 | Zenodo token for draft creation | author | ☐ pending |
 | AI-use statement wording | author | ☐ pending |
 
-Nothing is published until all five are ticked. The gate is re-checked once, immediately before upload.
+Farm data is no longer a blocker. The remaining two blocking items are the token (needed before any DOI can be
+reserved) and the final go-ahead for the release itself. The gate is re-checked once, immediately before upload.
